@@ -681,7 +681,7 @@ components:
       - name: "Visually Exposed Panels"
         id: "exposed-panels"
         customcss: "exposed-panels"
-        a11y: "Unselected panels are inert. They cannot be focused or clicked, are skipped by find in page, and are not available to screen readers or voice control. Because they stay visible, the HTML spec asks that inert content also be visually obscured. Without that, people may try to read or use content that does not respond, such as voice control users saying the name of a link they can see. The reduced opacity and scale signal that these panels are unavailable, so avoid raising the opacity close to full strength. On smaller viewports, unselected panels are not shown."
+        a11y: "Unselected panels are inert: they cannot be focused or clicked, are skipped by Find in Page, and are unavailable to screen readers and voice control. Because they remain visible, the HTML specification recommends visually obscuring inert content to discourage users from attempting interactions that won't work. Reduced opacity and scale communicate this unavailable state, so avoid setting opacity too close to full strength. On smaller viewports, unselected panels are hidden."
 
       - name: "Fixed Height"
         id: "fixed-height"

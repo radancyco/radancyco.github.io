@@ -4,7 +4,7 @@ components:
     desc: "Organize content into expandable and collapsible sections, allowing users to reveal or hide information as needed."
     path: "accordion"
     title: "Accordion"
-    version: "2.9.4" 
+    version: "2.9.5" 
     examples: 
 
       - name: "Default Setup"
@@ -255,7 +255,7 @@ components:
     desc: "An accessible, easy-to-implement modal for video and other content, replacing third-party components such as Fancybox."
     path: "dialog"
     title: "Dialog"
-    version: "1.2.8"
+    version: "1.2.9"
     examples:
 
       - name: "Default Setup"
@@ -283,8 +283,14 @@ components:
         note: "Set the <code>data-iframe-src</code> attribute to load a URL directly into an <code>iframe</code> within the dialog. Takes precedence over <code>data-src</code>."
         group: "Content"
 
-      - name: "Audio Description"
-        id: "audio-description"
+      - name: "Audio Description (Video)"
+        id: "audio-description-video"
+        a11y: "Audio descriptions are only necessary when meaningful visual information, such as on-screen text, actions, or scene changes, isn't conveyed through existing dialogue or sound. A separately produced, audio-described version of the video is the most widely supported way to provide them, and the only way for third-party players such as YouTube."
+        note: "Set the <code>data-audio-description</code> attribute to the URL of an audio-described version of the video (a video file, YouTube, Vimeo, Cloudflare, or Brightcove). A button is added to the dialog that switches between the two versions. The described video can alternatively be included in the <code>data-src</code> query string as <code>desc</code> (e.g., <code>https://youtube.com/embed/abc123?desc=https://youtube.com/embed/xyz789</code>), as the second example shows. Use this approach only when a separate attribute isn't practical."
+        group: "Accessibility"
+
+      - name: "Audio Description (VTT)"
+        id: "audio-description-vtt"
         a11y: "Audio descriptions are only necessary when meaningful visual information, such as on-screen text, actions, or scene changes, isn't conveyed through existing dialogue or sound. When needed, they provide a separate narration track that describes this content during natural pauses in the audio."
         note: "Set the <code>data-audio-description</code> attribute to a <code>src, label, srclang</code> value referencing a valid third-party or self-produced VTT file to add an audio description track. For self-hosted video, these parameters can alternatively be included in the <code>data-src</code> query string (e.g., <code>video.mp4?src=file.vtt&label=English&srclang=en</code>). Use this approach only when a separate attribute isn't practical."
         group: "Accessibility"
@@ -409,7 +415,7 @@ components:
     message: disclosure-use
     path: "disclosure"
     title: "Disclosure"
-    version: "2.5.0"
+    version: "2.5.1"
     examples:
 
       - name: "Default Setup"
@@ -657,7 +663,7 @@ components:
     message: use-accordion
     guidance: a11y-tab-placement
     title: "TabList"
-    version: "2.0.3"
+    version: "2.1.0"
     examples:
 
       - name: "Default Setup"
@@ -671,6 +677,11 @@ components:
       - name: "Enable Anchor"
         id: "enable-anchor"
         note: "In this demo, selecting a tab appends its configured anchor to the URL. Anchors can be useful for tracking interactions and creating links that navigate directly to specific content."
+
+      - name: "Visually Exposed Panels"
+        id: "exposed-panels"
+        customcss: "exposed-panels"
+        a11y: "Unselected panels are inert. They cannot be focused or clicked, are skipped by find in page, and are not available to screen readers or voice control. Because they stay visible, the HTML spec asks that inert content also be visually obscured. Without that, people may try to read or use content that does not respond, such as voice control users saying the name of a link they can see. The reduced opacity and scale signal that these panels are unavailable, so avoid raising the opacity close to full strength. On smaller viewports, unselected panels are not shown."
 
       - name: "Fixed Height"
         id: "fixed-height"

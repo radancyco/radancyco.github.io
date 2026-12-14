@@ -25,6 +25,12 @@
 
   <meta name="responsive-embedded-sizing">
 
+  {%- if page.ableplayer %}
+
+  <link href="https://clientfiles.tmpwebeng.com/shared-libraries/ableplayer/5.1.0/ableplayer.min.css" rel="stylesheet">
+
+  {%- endif %}
+
   {%- if page.slick %}
 
   <link href="{{ site.git-url }}/lib/a11y-slick-1.0.1/slick.min.css" rel="stylesheet">
@@ -341,9 +347,15 @@
 
   </footer>
 
-  {%- if page.jquery == true %}
+  {%- if page.jquery %}
 
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+  <script src="https://tbcdn.talentbrew.com/bundles/jquery-client.js"></script>
+
+  {%- endif %}
+
+  {%- if page.ableplayer %}
+
+  <script src="https://clientfiles.tmpwebeng.com/shared-libraries/ableplayer/5.1.0/ableplayer.min.js"></script>
 
   {%- endif %}
 

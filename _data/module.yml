@@ -4,7 +4,7 @@ components:
     desc: "Organize content into expandable and collapsible sections, allowing users to reveal or hide information as needed."
     path: "accordion"
     title: "Accordion"
-    version: "2.9.5" 
+    version: "2.9.6" 
     examples: 
 
       - name: "Default Setup"
@@ -70,7 +70,7 @@ components:
     desc: "Allow users to pause or resume web animations, videos, or other dynamic content for improved control and accessibility."
     path: "animation-toggle"
     title: "Animation Toggle"
-    version: "2.9.0"
+    version: "2.9.1"
     examples:
 
       - name: "Default Setup"
@@ -255,7 +255,7 @@ components:
     desc: "An accessible, easy-to-implement modal for video and other content, replacing third-party components such as Fancybox."
     path: "dialog"
     title: "Dialog"
-    version: "1.2.9"
+    version: "1.3.1"
     examples:
 
       - name: "Default Setup"
